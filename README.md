@@ -24,7 +24,6 @@ Currently working with **Python, FastAPI, TypeScript, Node.js, PostgreSQL, Redis
 | **Browser QA Agent** | Playwright, FastAPI, PostgreSQL, Next.js | On Production |
 | **Code Review Assistant** | FastAPI, GitHub API, Redis, PostgreSQL, Next.js | Planned |
 | **Scientific Evidence Claim Explorer** | FastAPI, OpenAlex, Semantic Scholar, Crossref, PostgreSQL | Planned |
-| **Browser QA Agent** | Playwright, FastAPI, PostgreSQL, Next.js | Planned |
 | **Realtime Architecture Board** | Node.js, TypeScript, WebSockets, Redis, PostgreSQL | Planned |
 
 ---
